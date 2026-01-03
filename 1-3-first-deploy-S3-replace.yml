@@ -1,0 +1,8 @@
+AWSTemplateFormatVersion: 2010-09-09
+Resources:
+  S3Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub first-cfn-udemybucket-${AWS::AccountId}-v2
+      VersioningConfiguration:
+        Status: Enabled
